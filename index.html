@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Security Awareness Training</title>
+
+<style>
+:root{
+    --primary:#c62828;
+    --primary-dark:#a61f1f;
+    --success:#107c10;
+    --warning:#ffb900;
+    --bg:#f4f6f9;
+    --text:#323130;
+    --muted:#605e5c;
+}
+
+*{
+    box-sizing:border-box;
+}
+
+body{
+    margin:0;
+    background:var(--bg);
+    font-family:"Segoe UI",Tahoma,Geneva,Verdana,sans-serif;
+    color:var(--text);
+}
+
+.hero{
+    background:linear-gradient(135deg,var(--primary),var(--primary-dark));
+    color:white;
+    text-align:center;
+    padding:60px 20px 90px;
+}
+
+.hero h1{
+    margin:0;
+    font-size:42px;
+    font-weight:600;
+}
+
+.hero p{
+    margin-top:12px;
+    font-size:18px;
+    opacity:.95;
+}
+
+.wrapper{
+    max-width:950px;
+    margin:-45px auto 40px;
+    padding:0 20px;
+}
+
+.card{
+    background:white;
+    border-radius:12px;
+    padding:40px;
+    box-shadow:0 8px 24px rgba(0,0,0,.08);
+}
+
+.badge{
+    display:inline-block;
+    background:#fff4ce;
+    color:#8a5700;
+    padding:8px 14px;
+    border-radius:20px;
+    font-size:13px;
+    font-weight:600;
+    margin-bottom:20px;
+}
+
+.alert{
+    background:#fde7e9;
+    border-left:5px solid var(--primary);
+    padding:18px;
+    margin:25px 0;
+    border-radius:4px;
+}
+
+.success{
+    background:#dff6dd;
+    border-left:5px solid var(--success);
+    padding:18px;
+    margin:25px 0;
+    border-radius:4px;
+}
+
+.notice{
+    background:#fff4ce;
+    border-left:5px solid var(--warning);
+    padding:18px;
+    margin:25px 0;
+    border-radius:4px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+    gap:16px;
+    margin-top:20px;
+}
+
+.tip{
+    background:#faf9f8;
+    border:1px solid #edebe9;
+    border-radius:8px;
+    padding:18px;
+}
+
+.tip h3{
+    margin-top:0;
+    font-size:18px;
+}
+
+.tip p{
+    margin-bottom:0;
+    color:var(--muted);
+    line-height:1.5;
+}
+
+h2{
+    color:var(--primary);
+    margin-top:0;
+}
+
+p{
+    line-height:1.7;
+}
+
+.footer{
+    text-align:center;
+    color:#605e5c;
+    font-size:13px;
+    margin-top:24px;
+}
+
+.score{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    margin-top:20px;
+    padding:15px;
+    background:#f3f2f1;
+    border-radius:8px;
+}
+
+.score-icon{
+    font-size:26px;
+}
+
+@media(max-width:768px){
+    .hero h1{
+        font-size:32px;
+    }
+
+    .card{
+        padding:25px;
+    }
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="hero">
+    <h1>Security Awareness Exercise</h1>
+    <p>This was a simulated phishing email conducted by the Information Security Team.</p>
+</div>
+
+<div class="wrapper">
+
+```
+<div class="card">
+
+    <div class="badge">Training Campaign</div>
+
+    <h2>You Reached the Simulation Landing Page</h2>
+
+    <p>
+        The email and sign-in page you interacted with were part of a scheduled security awareness exercise.
+        These exercises help employees recognize phishing attacks and strengthen our organization's security posture.
+    </p>
+
+    <div class="success">
+        <strong>Good news:</strong> No passwords were stored, transmitted, or used. This exercise was designed exclusively for training and awareness purposes.
+    </div>
+
+    <div class="notice">
+        <strong>Please keep this exercise confidential.</strong>
+        To preserve the accuracy of the campaign, avoid discussing the simulation with colleagues until the exercise has officially concluded.
+    </div>
+
+    <div class="alert">
+        <strong>Why are you seeing this page?</strong><br>
+        The email contained characteristics commonly used in phishing attacks, such as urgency, account-related concerns, and a request to sign in through a provided link.
+    </div>
+
+    <h2>Key Lessons</h2>
+
+    <div class="grid">
+
+        <div class="tip">
+            <h3>📧 Verify the Sender</h3>
+            <p>
+                Carefully review the sender address. Attackers often use names and domains that closely resemble trusted organizations.
+            </p>
+        </div>
+
+        <div class="tip">
+            <h3>⚠️ Be Wary of Urgency</h3>
+            <p>
+                Messages claiming your account will be disabled, suspended, or locked often attempt to create panic and bypass critical thinking.
+            </p>
+        </div>
+
+        <div class="tip">
+            <h3>🔗 Inspect Links</h3>
+            <p>
+                Before signing in, verify the destination website and ensure it belongs to the expected organization.
+            </p>
+        </div>
+
+        <div class="tip">
+            <h3>🔐 Protect Credentials</h3>
+            <p>
+                Never enter your password after following an unexpected email link without first verifying the legitimacy of the request.
+            </p>
+        </div>
+
+    </div>
+
+    <div class="score">
+        <div class="score-icon">🛡️</div>
+        <div>
+            Security awareness is one of the most effective defenses against phishing attacks. Every employee plays a critical role in protecting organizational data.
+        </div>
+    </div>
+
+    <p style="margin-top:30px;">
+        Thank you for participating in this exercise and helping strengthen our organization's cybersecurity culture.
+    </p>
+
+</div>
+
+<div class="footer">
+    Information Security Awareness Program • Internal Training Exercise
+</div>
+```
+
+</div>
+
+</body>
+</html>
